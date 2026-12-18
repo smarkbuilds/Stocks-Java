@@ -1,0 +1,18 @@
+# Compiled Java bytecode and build output
+bin/
+*.class
+
+# Generated runtime artifacts
+portfolio_audit_report.txt
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS-generated temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
